@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - Travel Planner</title>
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="profile-container">
+    <h1>My Profile</h1>
+    <!-- Edit Mode: Form for adding/updating profile data -->
+    <form id="profileForm" class="profile-form">
+      <label for="profilePic">Profile Picture URL</label>
+      <input type="text" id="profilePic" placeholder="Enter image URL" required />
+
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" placeholder="Enter your full name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label for="bio">Bio</label>
+      <textarea id="bio" placeholder="Tell us about yourself"></textarea>
+
+      <label for="tripsPlanned">Trips Planned</label>
+      <input type="number" id="tripsPlanned" placeholder="e.g., 5" />
+
+      <label for="totalBudget">Total Budget Spent (₹)</label>
+      <input type="number" id="totalBudget" placeholder="e.g., 120000" />
+
+      <label for="favorites">Favorite Destinations</label>
+      <input type="text" id="favorites" placeholder="e.g., Paris, Bali, New York" />
+
+      <label for="memberSince">Member Since</label>
+      <input type="date" id="memberSince" />
+
+      <button type="submit">Save Profile</button>
+    </form>
+
+    <!-- View Mode: Display profile information -->
+    <div id="profileView" class="profile-view" style="display: none;">
+      <div class="profile-picture">
+        <img id="viewProfilePic" src="" alt="Profile Picture" />
+      </div>
+      <div class="profile-info">
+        <h2 id="viewFullName"></h2>
+        <p id="viewEmail"></p>
+        <p id="viewBio"></p>
+        <p><strong>Trips Planned:</strong> <span id="viewTripsPlanned"></span></p>
+        <p><strong>Total Budget Spent:</strong> ₹<span id="viewTotalBudget"></span></p>
+        <p><strong>Favorite Destinations:</strong> <span id="viewFavorites"></span></p>
+        <p><strong>Member Since:</strong> <span id="viewMemberSince"></span></p>
+      </div>
+      <div class="view-buttons">
+        <button id="editProfileBtn">Edit Profile</button>
+        <button id="updateTravelDataBtn">Update Travel Data</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="profile.js"></script>
+</body>
+</html>

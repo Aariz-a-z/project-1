@@ -1,0 +1,121 @@
+/* Global Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Animated Gradient Background */
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+  }
+  
+  @keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Login Container Styles */
+  .login-container {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  .login-container h2 {
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  /* Input Group Styles */
+  .input-group {
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .input-group input:focus {
+    outline: none;
+    border-color: #667eea;
+  }
+  
+  .toggle-password {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 14px;
+    color: #667eea;
+    user-select: none;
+  }
+  
+  /* Button Styles */
+  button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button[type="submit"]:hover {
+    background: #556cd6;
+  }
+  
+  /* Success Message Styles */
+  .success-message {
+    font-size: 18px;
+    color: green;
+    margin-top: 20px;
+    animation: fadeIn 1s ease forwards;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  body {
+    background-image: url('https://static.vecteezy.com/system/resources/previews/038/971/864/non_2x/ai-generated-vintage-suitcase-hipster-hat-camera-and-passport-on-wooden-deck-tropical-sea-beach-and-palm-three-in-background-summer-holiday-traveling-concept-design-banner-with-copyspace-photo.jpg');
+    background-size: cover; /* Makes the image cover the whole background */
+    background-position: center; /* Centers the image */
+    background-attachment: fixed; /* Keeps the background image fixed while scrolling */
+    height: 100vh; /* Makes sure the body takes full height */
+    margin: 0; /* Removes any default margin */
+  }
+  
+  .login-container {
+    background-color: rgba(255, 255, 255, 0.8); /* Optional: Adds a semi-transparent white background to the login form */
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 50px auto; /* Centers the login container */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adds shadow for better visibility */
+  }
+  

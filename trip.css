@@ -1,0 +1,67 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #764fc6, #9b949c);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fdfdfd;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #007bff;
+  }
+  
+  .trip-section {
+    margin-bottom: 25px;
+  }
+  
+  .trip-section h2 {
+    margin-bottom: 10px;
+    color: #0056b3;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 5px;
+  }
+  
+  .trip-section p {
+    margin: 8px 0;
+    font-size: 1.1rem;
+  }
+  
+  .back-button {
+    display: block;
+    width: 220px;
+    margin: 30px auto 0;
+    padding: 12px;
+    background-color: #2ecc71;
+    color: #fff;
+    text-align: center;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .back-button:hover {
+    background-color: #27ae60;
+  }
+  body {
+    font-family: 'Roboto', sans-serif;
+    background: url('https://c.pxhere.com/photos/79/2c/boat_hdr_sunset_water_lake_colors_sun_nautical-712206.jpg!d') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
